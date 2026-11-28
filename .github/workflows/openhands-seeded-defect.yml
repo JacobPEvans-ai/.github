@@ -1,0 +1,12 @@
+# Seeded defect for the OpenHands blocking proof; this pull request is closed without merging.
+name: OpenHands seeded defect
+
+on: workflow_dispatch
+
+permissions: {}
+
+jobs:
+  seeded:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: peter-evans/create-pull-request@v7
