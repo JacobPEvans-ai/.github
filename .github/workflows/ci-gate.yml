@@ -4,9 +4,11 @@ name: CI Gate
 on:
   pull_request:
     types: [opened, synchronize, reopened]
+  push:
+    branches: [main]
 
 concurrency:
-  group: ci-gate-${{ github.event.pull_request.number }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: true
 
 permissions:
@@ -20,7 +22,10 @@ jobs:
       pull-requests: read
       actions: write
     uses: JacobPEvans/.github/.github/workflows/_ci-gate.yml@v1
+    secrets:
+      GH_ACTION_RELEASE_PLEASE_PRIVATE_KEY: ${{ secrets.GH_ACTION_RELEASE_PLEASE_PRIVATE_KEY }}
     with:
+      major_tag_follows_main: true
       profile: docs
       test_command: >-
         python3 -m venv .venv &&
