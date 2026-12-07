@@ -10,5 +10,5 @@ Organization defaults and the shared AI workflows.
 Call it from a job:
 
 ```yaml
-uses: JacobPEvans-ai/.github/.github/workflows/scope-classify.yml@v1
+uses: JacobPEvans-ai/.github/.github/workflows/scope-classify.yml@v0
 ```
