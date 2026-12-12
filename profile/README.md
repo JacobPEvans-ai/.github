@@ -3,11 +3,9 @@
 **Promptly getting agents in order.** Tools for coding-agent workflows, from
 plugins to permissions and evals.
 
-<p align="center">
-  <a href="https://docs.jacobpevans.com"><img src="https://img.shields.io/badge/docs-docs.jacobpevans.com-4FB3A9?style=flat-square" alt="Documentation" /></a>
-  <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/license-Apache--2.0-2F7E78?style=flat-square" alt="Apache-2.0" /></a>
-  <a href="https://www.conventionalcommits.org"><img src="https://img.shields.io/badge/commits-Conventional-E06B4A?style=flat-square" alt="Conventional Commits" /></a>
-</p>
+[![Documentation](https://img.shields.io/badge/docs-docs.jacobpevans.com-4FB3A9?style=flat-square)](https://docs.jacobpevans.com)
+[![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-2F7E78?style=flat-square)](https://www.apache.org/licenses/LICENSE-2.0)
+[![Conventional Commits](https://img.shields.io/badge/commits-Conventional-E06B4A?style=flat-square)](https://www.conventionalcommits.org)
 
 ## What lives here
 
@@ -31,40 +29,33 @@ topics, so the repository page is always the source of truth.
 
 ### ai
 
-| Repository | Description |
-| --- | --- |
-| [claude-code-plugins](https://github.com/JacobPEvans-ai/claude-code-plugins) | Claude Code plugins for agent skills, automation, and development workflows. |
-| [llm-prompt-evals](https://github.com/JacobPEvans-ai/llm-prompt-evals) | Evaluation harness for comparing large language model prompts against repeatable test cases. |
-| [tau2-bench](https://github.com/JacobPEvans-ai/tau2-bench) | tau2-bench fork: adds CLI flags for pinning every model role. |
+- [claude-code-plugins](https://github.com/JacobPEvans-ai/claude-code-plugins): Claude Code plugins for agent skills, automation, and development workflows.
+- [llm-prompt-evals](https://github.com/JacobPEvans-ai/llm-prompt-evals): Evaluation harness for comparing large language model prompts against repeatable
+  test cases.
+- [tau2-bench](https://github.com/JacobPEvans-ai/tau2-bench): tau2-bench fork: adds CLI flags for pinning every model role.
 
 ### governance
 
-| Repository | Description |
-| --- | --- |
-| [merge-flow-fixture](https://github.com/JacobPEvans-ai/merge-flow-fixture) | Tests merge queues, workflow lanes, and post-merge checks. |
-| [merge-flow-fixture-consumer](https://github.com/JacobPEvans-ai/merge-flow-fixture-consumer) | Tests commit pins and topic branch use across repositories. |
-| [pr-automation-fixture](https://github.com/JacobPEvans-ai/pr-automation-fixture) | A test fixture for pull request automation. |
+- [merge-flow-fixture](https://github.com/JacobPEvans-ai/merge-flow-fixture): Tests merge queues, workflow lanes, and post-merge checks.
+- [merge-flow-fixture-consumer](https://github.com/JacobPEvans-ai/merge-flow-fixture-consumer): Tests commit pins and topic branch use across repositories.
+- [pr-automation-fixture](https://github.com/JacobPEvans-ai/pr-automation-fixture): A test fixture for pull request automation.
 
 ### mlx
 
-| Repository | Description |
-| --- | --- |
-| [mlx-benchmarks](https://github.com/JacobPEvans-ai/mlx-benchmarks) | Reproducible benchmarks for MLX and locally hosted language models on Apple Silicon. |
+- [mlx-benchmarks](https://github.com/JacobPEvans-ai/mlx-benchmarks): Reproducible benchmarks for MLX and locally hosted language models on Apple Silicon.
 
 ### Other
 
-| Repository | Description |
-| --- | --- |
-| [ai-agents](https://github.com/JacobPEvans-ai/ai-agents) | Source-of-truth agent skills and instructions, generated for multiple AI coding agents |
-| [ai-assistant-instructions](https://github.com/JacobPEvans-ai/ai-assistant-instructions) | A comprehensive, vendor-agnostic framework for consistent AI-assisted development workflows - standardized instructions and commands that work seamlessly across Claude, Gemini, Copilot, and local AI models. |
-| [ai-cli-permissions](https://github.com/JacobPEvans-ai/ai-cli-permissions) | Tool-agnostic command permission policy for AI coding CLIs — one dataset, JSON Schema validated, rendered per tool |
+- [ai-agents](https://github.com/JacobPEvans-ai/ai-agents): Source-of-truth agent skills and instructions, generated for multiple AI coding agents
+- [ai-assistant-instructions](https://github.com/JacobPEvans-ai/ai-assistant-instructions): A comprehensive, vendor-agnostic framework for consistent
+  AI-assisted development workflows - standardized instructions and commands that work seamlessly across Claude, Gemini, Copilot, and local AI models.
+- [ai-cli-permissions](https://github.com/JacobPEvans-ai/ai-cli-permissions): Tool-agnostic command permission policy for AI coding CLIs — one dataset, JSON
+  Schema validated, rendered per tool
 
 ### profile
 
-| Repository | Description |
-| --- | --- |
-| [.agents](https://github.com/JacobPEvans-ai/.agents) | Reusable agent skills and guidance for consistent software work across AI coding tools. |
-| [.github](https://github.com/JacobPEvans-ai/.github) | Organization profile and community defaults for AI-assisted software development. |
+- [.agents](https://github.com/JacobPEvans-ai/.agents): Reusable agent skills and guidance for consistent software work across AI coding tools.
+- [.github](https://github.com/JacobPEvans-ai/.github): Organization profile and community defaults for AI-assisted software development.
 
 ## Archived repositories (0)
 
