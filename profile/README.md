@@ -23,9 +23,8 @@ plugins to permissions and evals.
 - Local model benchmarking:
   [`MLX benchmarks`](https://github.com/JacobPEvans-ai/mlx-benchmarks).
 
-The full table below is regenerated every week from each repository's own
-description and topics, so it never goes stale. (It also never takes a day
-off.)
+The full table below is built from each repository's own description and
+topics, so the repository page is always the source of truth.
 
 <!-- org-index:start -->
 ## Repositories
